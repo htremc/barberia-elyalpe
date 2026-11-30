@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://htremc.github.io/barberia-elyalpe/sitemap.xml
