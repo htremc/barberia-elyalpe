@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://htremc.github.io/barberia-elyalpe/sitemap.xml
+Sitemap: https://elyaalpe.smart-compound.com/sitemap.xml
